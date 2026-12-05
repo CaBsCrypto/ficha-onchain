@@ -145,4 +145,4 @@ The Week 1 package, manifests and presentations remain local delivery artifacts 
 
 TrustLeaf's Soroban contract source and accompanying documentation under [contracts/](./contracts/) are available under the [MIT License](./contracts/LICENSE). Third-party components retain their own licenses.
 
-All other TrustLeaf source is proprietary, © 2026 actor-alterno Studio / CaBsCrypto, and is available for evaluation and SOW validation.
+Elsewhere in the repository, file and package license notices apply where specified. Other TrustLeaf source is proprietary, © 2026 actor-alterno Studio / CaBsCrypto, and is available for evaluation and SOW validation.
